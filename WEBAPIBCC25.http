@@ -1,0 +1,6 @@
+@WEBAPIBCC25_HostAddress = http://localhost:5298
+
+GET {{WEBAPIBCC25_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
